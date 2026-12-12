@@ -3,8 +3,8 @@ import NavBar from "./components/NavBar";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NextBites",
-  description: "A little recipe site built with Next.js and TypeScript",
+  title: "NextBites | Quick recipes you'll actually cook",
+  description: "Find simple recipes, explore ingredients, and cook something delicious.",
 };
 
 export default function RootLayout({
