@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, polish-and-deploy]
+    branches: [main, polish-and-deploy, part3-shipping-fix]
   workflow_dispatch:
 
 permissions:

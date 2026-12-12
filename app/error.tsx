@@ -4,10 +4,10 @@ import { useEffect } from "react";
 
 export default function Error({
   error,
-  retry,
+  reset,
 }: {
   error: Error & { digest?: string };
-  retry: () => void;
+  reset: () => void;
 }) {
   useEffect(() => {
     console.error(error);
@@ -17,7 +17,7 @@ export default function Error({
     <main>
       <h1>Something went wrong</h1>
       <p>We couldn&apos;t load this page. Please try again.</p>
-      <button type="button" onClick={retry}>
+      <button type="button" onClick={reset}>
         Try again
       </button>
     </main>

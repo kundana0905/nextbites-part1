@@ -19,6 +19,6 @@ The static export is written to `out/`. Recipe pages are generated at build time
 
 ## Deploy
 
-GitHub Actions publishes the static export to GitHub Pages on pushes to `main` and the `polish-and-deploy` branch.
+GitHub Actions publishes the static export to GitHub Pages on pushes to `main`, `polish-and-deploy`, and `part3-shipping-fix`.
 
 Live site: https://kundana0905.github.io/nextbites-part1/
